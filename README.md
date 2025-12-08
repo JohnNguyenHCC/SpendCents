@@ -64,7 +64,6 @@ The project integrates rule-based reasoning, an LLM agent, client-side data stor
 /README.md                  ← Main documentation (this file)
 /SpendCents/                ← Frontend app (HTML/CSS/JS)
 /worker/                    ← Cloudflare Worker proxy code
-/notebooks/                 ← Data preprocessing + ML notebooks
 /docs/                      ← Technical report, user guide, slide deck
 ```
 
